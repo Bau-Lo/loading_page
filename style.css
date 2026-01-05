@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(31, 30, 30);
+}
+
+.loading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100 px;
+    height: 100px;
+    gap: 6px;
+}
+
+@keyframes scale{
+    0%, 40%, 100%{
+        transform: scaleY(0.05);
+    }
+    20%{
+        transform: scaleY(1);
+    }
+}
+
+.loading span{
+    width: 4px;
+    height: 80px;
+    background-color: RGB(231, 101, 77);
+    animation: scale 0.9s ease-in-out infinite;
+}
+
+/*:nth-child(nº) para referirnos a cada uno de los elementos span siguientes*/
+.loading span:nth-child(2){
+    background-color: RGB(222, 178, 168);
+    animation-delay: -0.8s;
+}
+
+.loading span:nth-child(3){
+    background-color: RGB(211, 205, 156);
+    animation-delay: -0.7s;
+}
+
+.loading span:nth-child(4){
+    background-color: RGB(112, 192, 163);
+    animation-delay: -0.6s;
+}
+
+.loading span:nth-child(5){
+    background-color: RGB(237, 186, 59);
+    animation-delay: -0.5s;
+}
+
